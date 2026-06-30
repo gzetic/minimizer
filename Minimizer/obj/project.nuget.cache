@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "9QgNeeMTc8Q=",
+  "success": true,
+  "projectFilePath": "/Users/gz/Projects/Minimizer/Minimizer/Minimizer.csproj",
+  "expectedPackageFiles": [
+    "/Users/gz/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.9/microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512",
+    "/Users/gz/.nuget/packages/microsoft.aspnetcore.components.webassembly/10.0.9/microsoft.aspnetcore.components.webassembly.10.0.9.nupkg.sha512",
+    "/Users/gz/.nuget/packages/microsoft.aspnetcore.components.webassembly.server/10.0.9/microsoft.aspnetcore.components.webassembly.server.10.0.9.nupkg.sha512",
+    "/Users/gz/.nuget/packages/microsoft.jsinterop.webassembly/10.0.9/microsoft.jsinterop.webassembly.10.0.9.nupkg.sha512",
+    "/Users/gz/.nuget/packages/mudblazor/9.6.0/mudblazor.9.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}
